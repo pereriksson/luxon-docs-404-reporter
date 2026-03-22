@@ -1,0 +1,11 @@
+{
+  "name": "luxon-docs-404-reporter",
+  "packageManager": "yarn@4.11.0",
+  "dependencies": {
+    "@playwright/test": "^1.58.2"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "type": "module"
+}
